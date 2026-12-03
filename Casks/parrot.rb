@@ -8,6 +8,9 @@ cask "parrot" do
   desc "Text-to-speech desktop app powered by Kokoro"
   homepage "https://github.com/rishiskhare/parrot"
 
+  auto_updates true
+  depends_on macos: :ventura
+
   app "Parrot.app"
 
   zap trash: [
