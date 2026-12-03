@@ -1,7 +1,7 @@
 cask "parrot" do
-  version "26.2.4"
+  version "26.12.1"
 
-  sha256 "10fac2409d0b6265f2ab7fc6897ca7189ea03d37e4b1f5510b43bf1d5d55367b"
+  sha256 "ccd284ac4d0c84d640c12be64bcb59dd8dd8bef048e1492e54bd2ab0d9d52bee"
   url "https://github.com/rishiskhare/parrot/releases/download/v#{version}/Parrot_#{version}_aarch64.dmg"
 
   name "Parrot"
